@@ -1,6 +1,6 @@
 // Offline-Cache: Die App funktioniert auch ohne Netz im Studio.
 // Bei Updates die Versionsnummer erhöhen.
-const CACHE = 'trainingslog-v1';
+const CACHE = 'trainingslog-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
